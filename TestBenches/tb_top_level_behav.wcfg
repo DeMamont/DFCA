@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_top_level_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="tb_top_level" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="79860000fs"></ZoomStartTime>
+      <ZoomEndTime time="272460001fs"></ZoomEndTime>
+      <Cursor1Time time="159860000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="157"></NameColumnWidth>
+      <ValueColumnWidth column_width="90"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="20" />
+   <wvobject fp_name="/tb_top_level/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/cfg_wr" type="logic">
+      <obj_property name="ElementShortName">cfg_wr</obj_property>
+      <obj_property name="ObjectShortName">cfg_wr</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/cfg_dst" type="array">
+      <obj_property name="ElementShortName">cfg_dst[1:0]</obj_property>
+      <obj_property name="ObjectShortName">cfg_dst[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/cfg_opcode" type="array">
+      <obj_property name="ElementShortName">cfg_opcode[2:0]</obj_property>
+      <obj_property name="ObjectShortName">cfg_opcode[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/cfg_p_a" type="logic">
+      <obj_property name="ElementShortName">cfg_p_a</obj_property>
+      <obj_property name="ObjectShortName">cfg_p_a</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/cfg_p_b" type="logic">
+      <obj_property name="ElementShortName">cfg_p_b</obj_property>
+      <obj_property name="ObjectShortName">cfg_p_b</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/cfg_out_slot" type="array">
+      <obj_property name="ElementShortName">cfg_out_slot[1:0]</obj_property>
+      <obj_property name="ObjectShortName">cfg_out_slot[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/cfg_out_arg" type="logic">
+      <obj_property name="ElementShortName">cfg_out_arg</obj_property>
+      <obj_property name="ObjectShortName">cfg_out_arg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/cfg_is_last" type="logic">
+      <obj_property name="ElementShortName">cfg_is_last</obj_property>
+      <obj_property name="ObjectShortName">cfg_is_last</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/ext_token_wr" type="logic">
+      <obj_property name="ElementShortName">ext_token_wr</obj_property>
+      <obj_property name="ObjectShortName">ext_token_wr</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/ext_token_dst" type="array">
+      <obj_property name="ElementShortName">ext_token_dst[1:0]</obj_property>
+      <obj_property name="ObjectShortName">ext_token_dst[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/ext_token_arg" type="logic">
+      <obj_property name="ElementShortName">ext_token_arg</obj_property>
+      <obj_property name="ObjectShortName">ext_token_arg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/ext_token_data" type="array">
+      <obj_property name="ElementShortName">ext_token_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">ext_token_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/out_valid" type="logic">
+      <obj_property name="ElementShortName">out_valid</obj_property>
+      <obj_property name="ObjectShortName">out_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/out_data" type="array">
+      <obj_property name="ElementShortName">out_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">out_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/CLK_PERIOD" type="other">
+      <obj_property name="ElementShortName">CLK_PERIOD</obj_property>
+      <obj_property name="ObjectShortName">CLK_PERIOD</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/OP_ADD" type="array">
+      <obj_property name="ElementShortName">OP_ADD[2:0]</obj_property>
+      <obj_property name="ObjectShortName">OP_ADD[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/OP_SUB" type="array">
+      <obj_property name="ElementShortName">OP_SUB[2:0]</obj_property>
+      <obj_property name="ObjectShortName">OP_SUB[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/OP_MUL" type="array">
+      <obj_property name="ElementShortName">OP_MUL[2:0]</obj_property>
+      <obj_property name="ObjectShortName">OP_MUL[2:0]</obj_property>
+   </wvobject>
+</wave_config>
